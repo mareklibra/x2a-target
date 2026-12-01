@@ -1,0 +1,20 @@
+[
+  {
+    "name": "nginx-multisite",
+    "path": "cookbooks/nginx-multisite",
+    "description": "Manages Nginx reverse-proxy and web hosting for three data-driven sites, including virtual hosts, document roots, development TLS certificates, static content, and host security controls.",
+    "technology": "Chef"
+  },
+  {
+    "name": "cache",
+    "path": "cookbooks/cache",
+    "description": "Installs and configures Memcached and Redis, including service management, Redis authentication, runtime directories, logging, and configuration adjustments.",
+    "technology": "Chef"
+  },
+  {
+    "name": "fastapi-tutorial",
+    "path": "cookbooks/fastapi-tutorial",
+    "description": "Deploys a FastAPI application with Python, PostgreSQL initialization and database provisioning, a checked-out application repository, virtual environment, generated environment configuration, and a systemd Uvicorn service.",
+    "technology": "Chef"
+  }
+]
