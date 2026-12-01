@@ -1,0 +1,20 @@
+[
+  {
+    "name": "nginx-multisite",
+    "path": "cookbooks/nginx-multisite",
+    "description": "Provides Nginx hosting for three SSL-enabled virtual hosts, including static content, certificates, security headers, rate limits, firewalling, SSH and sysctl hardening, and Fail2Ban.",
+    "technology": "Chef"
+  },
+  {
+    "name": "cache",
+    "path": "cookbooks/cache",
+    "description": "Configures Memcached and Redis caching services with Redis authentication, runtime and log directories, service enablement, SELinux-aware paths, and post-configuration cleanup.",
+    "technology": "Chef"
+  },
+  {
+    "name": "fastapi-tutorial",
+    "path": "cookbooks/fastapi-tutorial",
+    "description": "Deploys a FastAPI tutorial application with Python tooling, PostgreSQL initialization and database provisioning, virtualenv dependencies, environment configuration, and a systemd service.",
+    "technology": "Chef"
+  }
+]
