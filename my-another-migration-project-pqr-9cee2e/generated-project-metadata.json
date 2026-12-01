@@ -1,0 +1,20 @@
+[
+  {
+    "name": "cache",
+    "path": "cookbooks/cache",
+    "description": "Installs and configures Memcached and Redis through external Chef cookbooks, enables Redis, creates required log and PID directories, and applies Redis configuration settings.",
+    "technology": "Chef"
+  },
+  {
+    "name": "fastapi-tutorial",
+    "path": "cookbooks/fastapi-tutorial",
+    "description": "Installs Python and PostgreSQL prerequisites, deploys the FastAPI tutorial application, creates its virtual environment and configuration, and runs it as a systemd service on port 8000.",
+    "technology": "Chef"
+  },
+  {
+    "name": "nginx-multisite",
+    "path": "cookbooks/nginx-multisite",
+    "description": "Installs and configures nginx for three data-bag-driven sites, including virtual hosts, static content, enabled-site links, security settings, and development TLS certificates.",
+    "technology": "Chef"
+  }
+]
